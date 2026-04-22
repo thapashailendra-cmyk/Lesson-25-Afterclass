@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Random Numbers</title>
+</head>
+<body>
+    <h2>JavaScript Random Numbers</h2>
+    <button onclick="generateNumbers()">Generate Numbers</button>
+    <p id="result"></p>
+    <script>
+        function generateNumbers() {
+            var text = "";
+            var i = 0;
+            while (i < 10) {
+                var rand = Math.floor(Math.random() * 100); // 0–99
+                text += "<br>Random number is: " + rand;
+                i++;
+            }
+            document.getElementById("result").innerHTML = text;
+        }
+    </script>
+</body>
+</html>
